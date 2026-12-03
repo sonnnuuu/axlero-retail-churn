@@ -66,8 +66,8 @@ pip install -r requirements.txt
 ## Progress
 
 - [x] Repository and folder structure created
-- [x] Week 1: Data ingestion and EDA
-- [ ] Week 2: RFM and segmentation
+- [x] Week 1: Data ingestion and EDA 
+- [ ] Week 2: RFM and segmentation (RFM table done, K-Means in progress)
 - [ ] Week 3: Churn prediction
 - [ ] Week 4: Dashboard and report
 
